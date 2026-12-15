@@ -73,6 +73,12 @@
         <script>
             document.write('');
         </script>
+
+        <script>
+            var cam = document.createElement('a-entity');
+            cam.setAttribute('camera', '');
+            document.querySelector('a-scene').appendChild(cam);
+        </script>
     </a-scene>
 </body>
 </html>
