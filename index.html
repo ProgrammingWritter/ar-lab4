@@ -6,8 +6,9 @@
     <title>Лабораторная работа №4 - Карпов А.Е.</title>
     
     <script>
-        document.write('<scr' + 'ipt src="https://' + 'aframe.io/releases/1.4.2/aframe.min.js"></scr' + 'ipt>');
-        document.write('<scr' + 'ipt src="https://' + 'https://githack.com"></scr' + 'ipt>');
+        var p = 'https://';
+        document.write('<scr' + 'ipt src="' + p + 'aframe' + '.io/releases/1.4.2/aframe.min.js"></scr' + 'ipt>');
+        document.write('<scr' + 'ipt src="' + p + 'raw.githack' + '.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></scr' + 'ipt>');
     </script>
     
     <style>
@@ -49,12 +50,12 @@
                           animation="property: rotation; to: 360 180 0; loop: true; dur: 5000; easing: linear">
             </a-octahedron>
 
+            <a-torus position="0 0.5 0" radius="0.65" radius-tubular="0.02" color="#facc15" rotation="90 0 0"
+                     animation="property: rotation; to: 90 360 0; loop: true; dur: 4000; easing: linear">
+            </a-torus>
+
             <a-cylinder position="0 0.05 0" radius="0.65" height="0.05" color="#0284c7" opacity="0.6">
             </a-cylinder>
-
-            
-                <a-sphere position="0.65 0 0" radius="0.08" color="#facc15"></a-sphere>
-            
 
             <a-text value="STANKIN AR\nKarpov A.E." 
                     align="center" 
@@ -69,7 +70,9 @@
 
         </a-marker>
 
-        
+        <script>
+            document.write('');
+        </script>
     </a-scene>
 </body>
 </html>
