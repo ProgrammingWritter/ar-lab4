@@ -39,7 +39,7 @@ html
         <p><i>Наведите камеру смартфона на маркер для отображения 3D-объекта</i></p>
     </div>
 
-    <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false; detectionMode: mono_and_matrix;">
+    <a-scene embedded arjs="sourceType: webcam; sourceWidth: 1280; sourceHeight: 960; displayWidth: 1280; displayHeight: 960; debugUIEnabled: false; detectionMode: mono_and_matrix;">
         
         <!-- Если используете свой файл marker.patt, оставьте эту строку. Для теста с Hiro замените на <a-marker preset="hiro"> -->
         <a-marker type="pattern" url="marker.patt">
